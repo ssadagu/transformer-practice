@@ -1,0 +1,11 @@
+torch>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+jupyter>=1.0.0
+tqdm>=4.65.0
+
+# 한글 폰트 설정을 위한 추가 패키지 (선택사항)
+# macOS: brew install font-nanum-gothic
+# Windows: Microsoft Store에서 "나눔고딕" 설치
+# Linux: sudo apt-get install fonts-nanum
